@@ -8,7 +8,7 @@ Source lives in src/:
 Run from the project root:  python tools/build.py
 Writes index.html, about.html, ... into the project root.
 """
-import html as htmlesc, pathlib, re
+import hashlib, html as htmlesc, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
@@ -69,6 +69,10 @@ def render(name, meta):
         + "<main>\n" + body + "</main>\n"
         + read("partials/footer.html")
     )
+    # cache-bust CSS/JS so returning visitors get the latest files
+    for asset in ("styles.css", "main.js", "hero3d.js"):
+        v = hashlib.md5((ROOT / asset).read_bytes()).hexdigest()[:8]
+        html = html.replace(f'"{asset}"', f'"{asset}?v={v}"')
     (ROOT / f"{name}.html").write_text(html, encoding="utf-8", newline="\n")
     print("built", f"{name}.html")
 
