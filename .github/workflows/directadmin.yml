@@ -1,0 +1,49 @@
+name: Deploy to DirectAdmin (FTP)
+
+# Uploads the site to the DirectAdmin hosting account on every push to main.
+# Set these repository secrets first (Settings > Secrets and variables > Actions):
+#   FTP_SERVER    e.g. ftp.myhometeacher.co.za
+#   FTP_USERNAME  the DirectAdmin FTP user
+#   FTP_PASSWORD  that user's password
+# Optional repository variable FTP_DIR (default: ./domains/myhometeacher.co.za/public_html/)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: directadmin
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check FTP secrets are set
+        id: check
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+        run: |
+          if [ -z "$FTP_SERVER" ]; then
+            echo "FTP secrets not set yet - skipping DirectAdmin deploy."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.check.outputs.ready == 'true'
+      - name: Upload via FTP
+        if: steps.check.outputs.ready == 'true'
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          server-dir: ${{ vars.FTP_DIR || './domains/myhometeacher.co.za/public_html/' }}
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            .claude/**
+            README.md
