@@ -1,11 +1,11 @@
-name: Deploy to DirectAdmin (FTP)
+name: Deploy to cPanel hosting (FTP)
 
-# Uploads the site to the DirectAdmin hosting account on every push to main.
+# Uploads the site to the cPanel hosting account (myhometeacher.co.za) on every push to main.
 # Set these repository secrets first (Settings > Secrets and variables > Actions):
 #   FTP_SERVER    e.g. ftp.myhometeacher.co.za
-#   FTP_USERNAME  the DirectAdmin FTP user
+#   FTP_USERNAME  the cPanel FTP user
 #   FTP_PASSWORD  that user's password
-# Optional repository variable FTP_DIR (default: ./domains/myhometeacher.co.za/public_html/)
+# Optional repository variable FTP_DIR (default: ./public_html/)
 
 on:
   push:
@@ -40,7 +40,7 @@ jobs:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          server-dir: ${{ vars.FTP_DIR || './domains/myhometeacher.co.za/public_html/' }}
+          server-dir: ${{ vars.FTP_DIR || './public_html/' }}
           exclude: |
             **/.git*
             **/.git*/**
