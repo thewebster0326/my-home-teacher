@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" data-title-en="{{title}}" data-title-af="{{title_af}}" data-page="{{page}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{desc}}">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="canonical" href="https://myhometeacher.co.za/{{canonical}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{desc}}">
+<meta property="og:image" content="https://myhometeacher.co.za/assets/logo-512.jpg">
+<meta property="og:url" content="https://myhometeacher.co.za/{{canonical}}">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>
+  // Set language before paint to avoid flashing the wrong language
+  (function () {
+    var p = new URLSearchParams(location.search).get('lang');
+    var l = p || localStorage.getItem('mht-lang') || ((navigator.language || '').toLowerCase().indexOf('af') === 0 ? 'af' : 'en');
+    document.documentElement.lang = (l === 'af') ? 'af' : 'en';
+  })();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "My Home Teacher",
+  "url": "https://myhometeacher.co.za",
+  "logo": "https://myhometeacher.co.za/assets/logo-512.jpg",
+  "email": "info@myhometeacher.co.za",
+  "telephone": "+27622579987",
+  "areaServed": "ZA",
+  "availableLanguage": ["English", "Afrikaans"],
+  "description": "CAPS-aligned homeschool curriculum provider for Grades R to 9, and GED Support Tutoring."
+}
+</script>
+</head>
+<body>
+

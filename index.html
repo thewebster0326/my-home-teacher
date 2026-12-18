@@ -1,14 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-title-en="My Home Teacher | CAPS-Aligned Homeschooling, Grades R–9 | Afrikaans &amp; English" data-title-af="My Home Teacher | KABV-belynde Tuisonderrig, Graad R–9 | Afrikaans &amp; Engels" data-page="index">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My Home Teacher | CAPS-Aligned Homeschooling, Grades R–9 | Afrikaans &amp; English</title>
-<meta name="description" content="My Home Teacher: CAPS-aligned homeschool curriculum provider for Grades R–9, taught by a qualified, SACE-registered teacher. 100% online, in Afrikaans & English. GED Support Tutoring too.">
+<meta name="description" content="My Home Teacher: CAPS-aligned homeschool curriculum provider for Grades R–9, taught by a qualified, SACE-registered teacher. 100% online, in Afrikaans &amp; English.">
 <meta name="theme-color" content="#0b1f3a">
-<meta property="og:title" content="My Home Teacher — Homeschooling, With A Real Teacher">
-<meta property="og:description" content="CAPS-aligned Grades R–9, Afrikaans & English, 100% online. Taught by Teacher Goosen, SACE-registered.">
-<meta property="og:image" content="assets/logo-512.jpg">
+<link rel="canonical" href="https://myhometeacher.co.za/">
+<meta property="og:title" content="My Home Teacher | CAPS-Aligned Homeschooling, Grades R–9 | Afrikaans &amp; English">
+<meta property="og:description" content="My Home Teacher: CAPS-aligned homeschool curriculum provider for Grades R–9, taught by a qualified, SACE-registered teacher. 100% online, in Afrikaans &amp; English.">
+<meta property="og:image" content="https://myhometeacher.co.za/assets/logo-512.jpg">
+<meta property="og:url" content="https://myhometeacher.co.za/">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/png" href="assets/icon.png">
 <link rel="apple-touch-icon" href="assets/icon.png">
@@ -41,7 +43,6 @@
 </head>
 <body>
 
-<!-- SVG icon sprite -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <linearGradient id="g-brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d07a"/><stop offset="1" stop-color="#1f5fd6"/></linearGradient>
@@ -64,19 +65,19 @@
   <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6 11v5c3.5 2.5 8.5 2.5 12 0v-5M22 9v6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
   <symbol id="i-live" viewBox="0 0 24 24"><rect x="2.5" y="5" width="13" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 10l6-3.5v11l-6-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
 </svg>
-
 <header class="nav" id="top">
   <div class="nav__inner">
-    <a href="#top" class="brand" aria-label="My Home Teacher">
+    <a href="index.html" aria-current="page" class="is-active brand" aria-label="My Home Teacher — Home">
       <img src="assets/icon.png" alt="" width="44" height="44">
       <span class="brand__text">My Home <b>Teacher</b></span>
     </a>
     <nav class="nav__links" aria-label="Main">
-      <a href="#welcome"><span class="en">About</span><span class="af">Oor Ons</span></a>
-      <a href="#how"><span class="en">How It Works</span><span class="af">Hoe Dit Werk</span></a>
-      <a href="#fees"><span class="en">Fees</span><span class="af">Fooie</span></a>
-      <a href="#ged">GED</a>
-      <a href="#contact"><span class="en">Contact</span><span class="af">Kontak</span></a>
+      <a href="index.html" aria-current="page" class="is-active "><span class="en">Home</span><span class="af">Tuis</span></a>
+      <a href="about.html" class=""><span class="en">About</span><span class="af">Oor Ons</span></a>
+      <a href="how-it-works.html" class=""><span class="en">How It Works</span><span class="af">Hoe Dit Werk</span></a>
+      <a href="fees.html" class=""><span class="en">Fees</span><span class="af">Fooie</span></a>
+      <a href="ged.html" class="">GED</a>
+      <a href="contact.html" class=""><span class="en">Contact</span><span class="af">Kontak</span></a>
     </nav>
     <div class="nav__actions">
       <div class="lang" role="group" aria-label="Language / Taal">
@@ -84,15 +85,13 @@
         <button type="button" data-set-lang="af" aria-label="Afrikaans">AF</button>
         <span class="lang__pill" aria-hidden="true"></span>
       </div>
-      <a class="btn btn--sm btn--grad nav__cta" href="#contact"><span class="en">Enrol Now</span><span class="af">Skryf Nou In</span></a>
+      <a class="btn btn--sm btn--grad nav__cta" href="contact.html"><span class="en">Enrol Now</span><span class="af">Skryf Nou In</span></a>
       <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
     </div>
   </div>
 </header>
 
 <main>
-
-<!-- HERO -->
 <section class="hero">
   <canvas id="hero3d" aria-hidden="true"></canvas>
   <div class="hero__glow" aria-hidden="true"></div>
@@ -115,7 +114,7 @@
         <li><span class="en">100% Online</span><span class="af">100% Aanlyn</span></li>
       </ul>
       <div class="hero__btns reveal">
-        <a class="btn btn--grad" href="#contact"><span class="en">Enrol Now</span><span class="af">Skryf Nou In</span><svg><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--grad" href="contact.html"><span class="en">Enrol Now</span><span class="af">Skryf Nou In</span><svg><use href="#i-arrow"/></svg></a>
         <a class="btn btn--glass" href="https://wa.me/27622579987" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span class="en">WhatsApp Us</span><span class="af">WhatsApp Ons</span></a>
       </div>
     </div>
@@ -137,102 +136,43 @@
       </div>
     </div>
   </div>
-  <a href="#welcome" class="scroll-cue" aria-label="Scroll"><span></span></a>
+  <a href="#intro" class="scroll-cue" aria-label="Scroll"><span></span></a>
 </section>
 
-<!-- WELCOME -->
-<section class="section welcome" id="welcome">
-  <div class="container welcome__grid">
-    <div class="welcome__badge reveal" data-tilt>
-      <div class="badge3d">
-        <img src="assets/icon.png" alt="" width="256" height="256">
-        <div class="badge3d__ring"></div>
-      </div>
-      <p class="welcome__sig">Teacher Goosen<small><span class="en">Qualified · SACE-registered</span><span class="af">Gekwalifiseerd · SACE-geregistreer</span></small></p>
-    </div>
-    <div class="welcome__copy">
-      <p class="eyebrow reveal"><span class="en">Welcome, Parents</span><span class="af">Welkom, Ouers</span></p>
-      <h2 class="h2 reveal">
-        <span class="en">Hi, I'm Teacher Goosen, and I understand how overwhelming homeschooling can feel.</span>
-        <span class="af">Hallo, ek is Juffrou Goosen, en ek verstaan hoe oorweldigend tuisonderrig kan voel.</span>
-      </h2>
-      <p class="reveal">
-        <span class="en">You want the best for your child, but you don't want to fight every morning over schoolwork, and you don't know where to start with the Department of Education.</span>
-        <span class="af">Jy wil die beste vir jou kind hê, maar jy wil nie elke oggend oor skoolwerk baklei nie, en jy weet nie waar om te begin met die Departement van Onderwys nie.</span>
-      </p>
-      <p class="big-line reveal">
-        <span class="en">My Home Teacher does the teaching for you.</span>
-        <span class="af">My Home Teacher doen die onderrig vir jou.</span>
-      </p>
-      <p class="reveal">
-        <span class="en">We provide a complete CAPS-aligned programme for Grades R to 9, taught by a qualified, SACE-registered teacher, through pre-recorded online lessons. Your child learns in the comfort of your own home, at their own pace — with a real teacher guiding them every step.</span>
-        <span class="af">Ons verskaf 'n volledige KABV-belynde program vir Graad R tot 9, aangebied deur 'n gekwalifiseerde, SACE-geregistreerde juffrou, deur vooraf-opgeneemde aanlyn lesse. Jou kind leer in die gerief van julle eie huis, teen hulle eie pas — met 'n regte juffrou wat hulle elke stap lei.</span>
-      </p>
-      <p class="pill-note reveal"><svg><use href="#i-lang"/></svg>
-        <span class="en">Available in Afrikaans &amp; English.</span>
-        <span class="af">Beskikbaar in Afrikaans &amp; Engels.</span>
-      </p>
-    </div>
-  </div>
-</section>
 
-<!-- HONESTY -->
-<section class="section honesty" id="honesty">
+<!-- STATS -->
+<section class="stats-wrap" id="intro">
   <div class="container">
-    <div class="honesty__card reveal">
-      <div class="honesty__head">
-        <span class="alert-chip">!</span>
-        <p class="eyebrow eyebrow--light"><span class="en">Very Important — Please Read This</span><span class="af">Baie Belangrik — Lees Asseblief Hierdie</span></p>
-      </div>
-      <h2 class="h2 h2--light">
-        <span class="en">There is <u>NO</u> such thing as an “accredited” curriculum provider for Grades R to 9 in South Africa.</span>
-        <span class="af">Daar is <u>NIE</u> so iets soos 'n “geakkrediteerde” kurrikulumverskaffer vir Graad R tot 9 in Suid-Afrika nie.</span>
-      </h2>
-      <p class="honesty__sub">
-        <span class="en">We want to be 100% honest with you, because many providers are not.</span>
-        <span class="af">Ons wil 100% eerlik met jou wees, want baie verskaffers is nie.</span>
-      </p>
-      <div class="honesty__grid">
-        <div>
-          <p>
-            <span class="en">In South Africa, the Department of Basic Education (DBE) does <b>NOT</b> accredit homeschool curriculum providers for Grades R to 9. Umalusi does <b>NOT</b> accredit them either.</span>
-            <span class="af">In Suid-Afrika akkrediteer die Departement van Basiese Onderwys (DBO) <b>NIE</b> tuisonderrig kurrikulumverskaffers vir Graad R tot 9 nie. Umalusi akkrediteer hulle ook <b>NIE</b> nie.</span>
-          </p>
-          <p><span class="en">For Grades R to 9, the law only requires that the programme is:</span><span class="af">Vir Graad R tot 9 vereis die wet slegs dat die program:</span></p>
-          <blockquote>
-            <span class="en">“at least comparable to, and not inferior to, the standard of the National Curriculum Statement (CAPS)”</span>
-            <span class="af">“ten minste vergelykbaar is met, en nie minderwaardig is aan, die standaard van die Nasionale Kurrikulumstelling (KABV) nie”</span>
-          </blockquote>
-          <p class="honesty__punch"><span class="en">That is exactly what we do.</span><span class="af">Dit is presies wat ons doen.</span></p>
-        </div>
-        <div class="honesty__list">
-          <h3>
-            <span class="en">My Home Teacher is a <em>CAPS-ALIGNED</em> curriculum provider. That means:</span>
-            <span class="af">My Home Teacher is 'n <em>KABV-BELYNDE</em> kurrikulumverskaffer. Dit beteken:</span>
-          </h3>
-          <ul class="checks checks--light">
-            <li><svg><use href="#i-check"/></svg><span class="en">We follow CAPS content, topics and standards</span><span class="af">Ons volg KABV-inhoud, onderwerpe en standaarde</span></li>
-            <li><svg><use href="#i-check"/></svg><span class="en">We use the FREE DBE workbooks from the Department of Education</span><span class="af">Ons gebruik die GRATIS DBO-werkboeke van die Departement van Onderwys</span></li>
-            <li><svg><use href="#i-check"/></svg><span class="en">Plus our own CAPS-aligned workbooks, written by a qualified teacher</span><span class="af">Plus ons eie KABV-belynde werkboeke, geskryf deur 'n gekwalifiseerde juffrou</span></li>
-            <li><svg><use href="#i-check"/></svg><span class="en">Your child is taught by a qualified, SACE-registered teacher — not just given PDFs to figure out alone</span><span class="af">Jou kind word deur 'n gekwalifiseerde, SACE-geregistreerde juffrou onderrig — nie net PDF's gegee om alleen uit te figureer nie</span></li>
-          </ul>
-        </div>
-      </div>
-      <div class="honesty__foot">
-        <p>
-          <span class="en">We are <b>NOT</b> a school. We are <b>NOT</b> claiming to be accredited — because no accreditation exists for Grades R to 9. Any provider who tells you they are “accredited” for Grade R-9 is misleading you.</span>
-          <span class="af">Ons is <b>NIE</b> 'n skool nie. Ons beweer <b>NIE</b> dat ons geakkrediteer is nie — want geen akkreditasie bestaan vir Graad R tot 9 nie. Enige verskaffer wat vir jou sê hulle is “geakkrediteer” vir Graad R-9, mislei jou.</span>
-        </p>
-        <p class="matric-note"><svg><use href="#i-cap"/></svg>
-          <span class="en"><b>For Grades 10-12 (Matric):</b> You WILL need a SACAI / IEB registered provider. We will help you transition your child when they finish Grade 9.</span>
-          <span class="af"><b>Vir Graad 10-12 (Matriek):</b> Jy SAL 'n SACAI / IEB-geregistreerde verskaffer nodig hê. Ons sal jou help om jou kind oor te skakel wanneer hulle Graad 9 klaar maak.</span>
-        </p>
-      </div>
+    <div class="stats">
+      <div class="stat reveal" data-tilt><b>R – 9</b><span><span class="en">Grades covered</span><span class="af">Grade gedek</span></span></div>
+      <div class="stat reveal" data-tilt><b>AF · EN</b><span><span class="en">Two languages</span><span class="af">Twee tale</span></span></div>
+      <div class="stat reveal" data-tilt><b>100%</b><span><span class="en">Online, at home</span><span class="af">Aanlyn, by die huis</span></span></div>
+      <div class="stat reveal" data-tilt><b><span class="en">FREE</span><span class="af">GRATIS</span></b><span><span class="en">Trial week</span><span class="af">Proefweek</span></span></div>
     </div>
   </div>
 </section>
 
-<!-- HOW IT WORKS -->
+<!-- WELCOME TEASER -->
+<section class="section split-sec">
+  <div class="container split">
+    <div class="photo-3d photo-3d--left reveal" data-tilt>
+      <div class="photo-3d__frame"><img src="assets/img/mother-son.jpg" alt="Mother and son doing schoolwork together at home" loading="lazy" width="1400" height="788"></div>
+      <div class="photo-3d__badge"><svg><use href="#i-shield"/></svg><span class="en">SACE-registered</span><span class="af">SACE-geregistreer</span></div>
+    </div>
+    <div>
+      <p class="eyebrow reveal"><span class="en">Welcome, Parents</span><span class="af">Welkom, Ouers</span></p>
+      <h2 class="h2 reveal"><span class="en">My Home Teacher <em>does the teaching</em> for you.</span><span class="af">My Home Teacher <em>doen die onderrig</em> vir jou.</span></h2>
+      <p class="reveal"><span class="en">Hi, I'm Teacher Goosen, and I understand how overwhelming homeschooling can feel. We provide a complete CAPS-aligned programme for Grades R to 9, taught by a qualified, SACE-registered teacher, through pre-recorded online lessons.</span><span class="af">Hallo, ek is Juffrou Goosen, en ek verstaan hoe oorweldigend tuisonderrig kan voel. Ons verskaf 'n volledige KABV-belynde program vir Graad R tot 9, aangebied deur 'n gekwalifiseerde, SACE-geregistreerde juffrou, deur vooraf-opgeneemde aanlyn lesse.</span></p>
+      <ul class="checks reveal">
+        <li><svg><use href="#i-check"/></svg><span class="en">Your child learns at home, at their own pace</span><span class="af">Jou kind leer by die huis, teen hulle eie pas</span></li>
+        <li><svg><use href="#i-check"/></svg><span class="en">A real teacher guiding them every step</span><span class="af">'n Regte juffrou wat hulle elke stap lei</span></li>
+        <li><svg><use href="#i-check"/></svg><span class="en">Available in Afrikaans &amp; English</span><span class="af">Beskikbaar in Afrikaans &amp; Engels</span></li>
+      </ul>
+      <a class="btn btn--outline reveal" href="about.html"><span class="en">Meet Teacher Goosen</span><span class="af">Ontmoet Juffrou Goosen</span><svg><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
 <section class="section how" id="how">
   <div class="container">
     <div class="section__head">
@@ -241,18 +181,21 @@
     </div>
     <div class="steps">
       <article class="step reveal" data-tilt>
+        <div class="step__img"><img src="assets/img/girl-laptop.jpg" alt="Girl with headphones watching an online lesson on a laptop" loading="lazy" width="1400" height="933"></div>
         <div class="step__num">01</div>
         <div class="step__icon"><svg><use href="#i-play"/></svg></div>
         <h3><span class="en">Watch</span><span class="af">Kyk</span></h3>
         <p><span class="en">Your child watches pre-recorded video lessons from a qualified teacher, in Afrikaans or English. Short, clear, and fun. No Zoom stress. Watch anytime.</span><span class="af">Jou kind kyk vooraf-opgeneemde videolesse van 'n gekwalifiseerde juffrou, in Afrikaans of Engels. Kort, duidelik, en pret. Geen Zoom-stres nie. Kyk enige tyd.</span></p>
       </article>
       <article class="step reveal" data-tilt>
+        <div class="step__img"><img src="assets/img/boy-writing.jpg" alt="Boy working in his workbook" loading="lazy" width="1400" height="933"></div>
         <div class="step__num">02</div>
         <div class="step__icon"><svg><use href="#i-book"/></svg></div>
         <h3><span class="en">Do</span><span class="af">Doen</span></h3>
         <p><span class="en">Assignments, workbooks and activities are loaded onto our online classroom (Google Classroom). Free DBE workbooks + our own workbooks, ready to download.</span><span class="af">Take, werkboeke en aktiwiteite word op ons aanlyn klaskamer (Google Classroom) gelaai. Gratis DBO-werkboeke + ons eie werkboeke, gereed om af te laai.</span></p>
       </article>
       <article class="step reveal" data-tilt>
+        <div class="step__img"><img src="assets/img/kids-writing.jpg" alt="Children completing their schoolwork" loading="lazy" width="1400" height="933"></div>
         <div class="step__num">03</div>
         <div class="step__icon"><svg><use href="#i-upload"/></svg></div>
         <h3><span class="en">Show Us</span><span class="af">Wys Ons</span></h3>
@@ -266,174 +209,77 @@
   </div>
 </section>
 
-<!-- INCLUDED -->
-<section class="section included" id="included">
+
+<!-- HONESTY TEASER -->
+<section class="section honesty honesty--teaser">
+  <div class="container">
+    <div class="honesty__card reveal">
+      <div class="honesty__head">
+        <span class="alert-chip">!</span>
+        <p class="eyebrow eyebrow--light"><span class="en">Very Important — Please Read This</span><span class="af">Baie Belangrik — Lees Asseblief Hierdie</span></p>
+      </div>
+      <h2 class="h2 h2--light">
+        <span class="en">There is <u>NO</u> such thing as an “accredited” curriculum provider for Grades R to 9 in South Africa.</span>
+        <span class="af">Daar is <u>NIE</u> so iets soos 'n “geakkrediteerde” kurrikulumverskaffer vir Graad R tot 9 in Suid-Afrika nie.</span>
+      </h2>
+      <p class="honesty__sub"><span class="en">We want to be 100% honest with you, because many providers are not. My Home Teacher is a <b>CAPS-ALIGNED</b> curriculum provider.</span><span class="af">Ons wil 100% eerlik met jou wees, want baie verskaffers is nie. My Home Teacher is 'n <b>KABV-BELYNDE</b> kurrikulumverskaffer.</span></p>
+      <a class="btn btn--light" href="about.html#honesty"><span class="en">Read why</span><span class="af">Lees hoekom</span><svg><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" aria-label="Learning at home">
+  <div class="gallery__track">
+    <img src="assets/img/girl-laptop.jpg" alt="Girl with headphones learning on a laptop" loading="lazy" width="1400" height="933">
+    <img src="assets/img/boy-reading.jpg" alt="Brothers doing schoolwork at the dining table" loading="lazy" width="1400" height="933">
+    <img src="assets/img/mother-child-couch.jpg" alt="Mother and daughter learning together" loading="lazy" width="1400" height="788">
+    <img src="assets/img/boy-writing.jpg" alt="Boy writing in his workbook" loading="lazy" width="1400" height="1050">
+    <img src="assets/img/outdoor-study.jpg" alt="Learners studying outdoors" loading="lazy" width="1400" height="933">
+    <img src="assets/img/kids-writing.jpg" alt="Children writing at a table" loading="lazy" width="1400" height="933">
+    <img src="assets/img/girl-laptop.jpg" alt="" aria-hidden="true" loading="lazy" width="1400" height="933">
+    <img src="assets/img/boy-reading.jpg" alt="" aria-hidden="true" loading="lazy" width="1400" height="933">
+    <img src="assets/img/mother-child-couch.jpg" alt="" aria-hidden="true" loading="lazy" width="1400" height="788">
+    <img src="assets/img/boy-writing.jpg" alt="" aria-hidden="true" loading="lazy" width="1400" height="1050">
+    <img src="assets/img/outdoor-study.jpg" alt="" aria-hidden="true" loading="lazy" width="1400" height="933">
+    <img src="assets/img/kids-writing.jpg" alt="" aria-hidden="true" loading="lazy" width="1400" height="933">
+  </div>
+</section>
+
+<!-- FEES + GED TEASERS -->
+<section class="section teasers">
   <div class="container">
     <div class="section__head">
-      <p class="eyebrow reveal"><span class="en">Everything You Need</span><span class="af">Alles Wat Jy Nodig Het</span></p>
-      <h2 class="h2 reveal"><span class="en">What Is <em>Included?</em></span><span class="af">Wat Is <em>Ingesluit?</em></span></h2>
-    </div>
-    <div class="features">
-      <div class="feature reveal" data-tilt><svg><use href="#i-play"/></svg><p><span class="en">Pre-recorded CAPS-aligned lessons by a qualified teacher</span><span class="af">Vooraf-opgeneemde KABV-belynde lesse deur 'n gekwalifiseerde juffrou</span></p></div>
-      <div class="feature reveal" data-tilt><svg><use href="#i-cal"/></svg><p><span class="en">Timetable + weekly plan</span><span class="af">Rooster + weeklikse plan</span></p></div>
-      <div class="feature reveal" data-tilt><svg><use href="#i-book"/></svg><p><span class="en">Workbooks — FREE DBE workbooks + My Home Teacher workbooks on Google Classroom</span><span class="af">Werkboeke — GRATIS DBO-werkboeke + My Home Teacher werkboeke op Google Classroom</span></p></div>
-      <div class="feature reveal" data-tilt><svg><use href="#i-clip"/></svg><p><span class="en">Assignments and assessments every term</span><span class="af">Take en assesserings elke kwartaal</span></p></div>
-      <div class="feature reveal" data-tilt><svg><use href="#i-report"/></svg><p><span class="en">Term Reports issued by a qualified teacher</span><span class="af">Kwartaalverslae uitgereik deur 'n gekwalifiseerde juffrou</span></p></div>
-      <div class="feature reveal" data-tilt><svg><use href="#i-help"/></svg><p><span class="en">Help with parent registration at the Department of Education</span><span class="af">Hulp met ouer-registrasie by die Departement van Onderwys</span></p></div>
-      <div class="feature feature--wide reveal" data-tilt><svg><use href="#i-lang"/></svg><p><span class="en">Afrikaans &amp; English</span><span class="af">Afrikaans &amp; Engels</span></p></div>
-    </div>
-  </div>
-</section>
-
-<!-- REPORTS -->
-<section class="section reports" id="reports">
-  <div class="container reports__grid">
-    <div>
-      <p class="eyebrow reveal"><span class="en">Reports &amp; Assessments</span><span class="af">Verslae &amp; Assessering</span></p>
-      <h2 class="h2 reveal"><span class="en">How We Keep It <em>Honest</em></span><span class="af">Hoe Ons Dit <em>Eerlik</em> Hou</span></h2>
-      <p class="reveal"><b><span class="en">Every Term:</span><span class="af">Elke Kwartaal:</span></b>
-        <span class="en">Your child receives a Term Report from their teacher.</span>
-        <span class="af">Jou kind ontvang 'n Kwartaalverslag van hulle juffrou.</span></p>
-      <p class="reveal"><b><span class="en">End of Each Phase — Grade 3, Grade 6 and Grade 9:</span><span class="af">Einde van Elke Fase — Graad 3, Graad 6 en Graad 9:</span></b>
-        <span class="en">By law, your child needs an assessment by a competent, independent assessor.</span>
-        <span class="af">Volgens die wet benodig jou kind 'n assessering deur 'n bevoegde, onafhanklike assesseerder.</span></p>
-      <div class="included-box reveal">
-        <p class="included-box__title"><svg><use href="#i-shield"/></svg><span class="en">At My Home Teacher, this is included and arranged for you:</span><span class="af">By My Home Teacher is dit ingesluit en word dit vir jou gereël:</span></p>
-        <p><span class="en">An <b>INDEPENDENT</b> assessor (not your child's daily teacher) will assess your child at the end of Grade 3, 6 and 9. This assessor is paid for by My Home Teacher. <b>You do not pay extra.</b></span><span class="af">'n <b>ONAFHANKLIKE</b> assesseerder (nie jou kind se daaglikse juffrou nie) sal jou kind aan die einde van Graad 3, 6 en 9 assesseer. Hierdie assesseerder word deur My Home Teacher betaal. <b>Jy betaal nie ekstra nie.</b></span></p>
-        <p class="muted"><span class="en">This keeps the report independent, trustworthy, and acceptable to the Department of Education.</span><span class="af">Dit hou die verslag onafhanklik, betroubaar, en aanvaarbaar vir die Departement van Onderwys.</span></p>
-      </div>
-    </div>
-    <div class="phases reveal" aria-label="Grade 3, 6 and 9 independent assessments">
-      <div class="phase-track"></div>
-      <div class="phase" style="--d:0"><div class="phase__cube"><span><small><span class="en">Grade</span><span class="af">Graad</span></small>3</span></div><p><span class="en">Foundation Phase</span><span class="af">Grondslagfase</span></p></div>
-      <div class="phase" style="--d:1"><div class="phase__cube"><span><small><span class="en">Grade</span><span class="af">Graad</span></small>6</span></div><p><span class="en">Intermediate Phase</span><span class="af">Intermediêre Fase</span></p></div>
-      <div class="phase" style="--d:2"><div class="phase__cube"><span><small><span class="en">Grade</span><span class="af">Graad</span></small>9</span></div><p><span class="en">Senior Phase</span><span class="af">Senior Fase</span></p></div>
-    </div>
-  </div>
-</section>
-
-<!-- GED -->
-<section class="section ged" id="ged">
-  <div class="container">
-    <div class="ged__card reveal">
-      <div class="ged__intro">
-        <span class="new-chip"><span class="en">New Service</span><span class="af">Nuwe Diens</span></span>
-        <h2 class="h2 h2--light"><span class="en">GED <em>Support Tutor</em></span><span class="af">GED <em>Ondersteuningsonderrig</em></span></h2>
-        <p><span class="en">We are also a GED Support Tutor. This is <b>SEPARATE</b> from our Grades R-9 CAPS programme.</span><span class="af">Ons is ook 'n GED Ondersteuningsonderwyser. Dit is <b>APART</b> van ons Graad R-9 KABV-program.</span></p>
-        <p><span class="en">GED is an American high school equivalency qualification, done through <a href="https://ged.com" target="_blank" rel="noopener">GED.com</a>.</span><span class="af">GED is 'n Amerikaanse hoërskool-ekwivalensie kwalifikasie, gedoen deur <a href="https://ged.com" target="_blank" rel="noopener">GED.com</a>.</span></p>
-        <p class="ged__disclaimer"><span class="en">We are <b>NOT</b> GED.com. We do <b>NOT</b> issue the GED. The student registers themselves on GED.com and writes the official exams at an approved Pearson VUE test centre.</span><span class="af">Ons is <b>NIE</b> GED.com nie. Ons reik <b>NIE</b> die GED uit nie. Die student registreer self op GED.com en skryf die amptelike eksamens by 'n goedgekeurde Pearson VUE-toetssentrum.</span></p>
-      </div>
-      <div class="ged__what">
-        <h3><span class="en">What we DO as your GED Support Tutor:</span><span class="af">Wat ons DOEN as jou GED Ondersteuningsonderwyser:</span></h3>
-        <ul class="ged__list">
-          <li><svg><use href="#i-live"/></svg><span class="en">Live, face-to-face online lessons — NOT pre-recorded. You can ask questions live.</span><span class="af">Lewendige, aangesig-tot-aangesig aanlyn lesse — NIE vooraf-opgeneem nie. Jy kan vrae vra terwyl ons praat.</span></li>
-          <li><svg><use href="#i-book"/></svg><span class="en">We teach all 4 GED subjects:</span><span class="af">Ons onderrig al 4 GED-vakke:</span>
-            <div class="subjects">
-              <span><span class="en">Mathematical Reasoning</span><span class="af">Wiskundige Redenering</span></span>
-              <span><span class="en">Reasoning Through Language Arts</span><span class="af">Redenering deur Taalkuns</span></span>
-              <span><span class="en">Social Studies</span><span class="af">Sosiale Studies</span></span>
-              <span><span class="en">Science</span><span class="af">Wetenskap</span></span>
-            </div>
-          </li>
-          <li><svg><use href="#i-clip"/></svg><span class="en">We give you mock tests before you write your practice tests and your finals, so you walk in prepared.</span><span class="af">Ons gee vir jou proeftoetse voordat jy jou oefentoetse en jou finale eksamens skryf, sodat jy voorbereid instap.</span></li>
-          <li><svg><use href="#i-cal"/></svg><span class="en">We help you plan your study schedule and track your readiness on GED.com.</span><span class="af">Ons help jou om jou studie-skedule te beplan en jou gereedheid op GED.com dop te hou.</span></li>
-        </ul>
-        <p class="ged__road"><span class="en">If you are 17 or older, finished Grade 9 or 10, and matric is not the right road for you, GED might be your road. We will walk it with you.</span><span class="af">As jy 17 of ouer is, Graad 9 of 10 klaar gemaak het, en matriek nie die regte pad vir jou is nie, dan is GED dalk jou pad. Ons sal saam met jou stap.</span></p>
-        <a class="btn btn--light" href="https://wa.me/27622579987?text=GED" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span class="en">Message us “GED” for more info</span><span class="af">Stuur vir ons “GED” vir meer inligting</span></a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FEES -->
-<section class="section fees" id="fees">
-  <div class="container">
-    <div class="section__head">
-      <p class="eyebrow reveal"><span class="en">Our Fees</span><span class="af">Ons Fooie</span></p>
+      <p class="eyebrow reveal"><span class="en">Our Programmes</span><span class="af">Ons Programme</span></p>
       <h2 class="h2 reveal"><span class="en">Simple, <em>No Hidden Costs</em></span><span class="af">Eenvoudig, <em>Geen Versteekte Koste Nie</em></span></h2>
     </div>
-    <div class="prices">
-      <article class="price reveal" data-tilt>
-        <p class="price__grade"><span class="en">Grade R – Grade 3</span><span class="af">Graad R – Graad 3</span></p>
-        <p class="price__amt"><sup>R</sup>750<small><span class="en">/ month</span><span class="af">/ maand</span></small></p>
-        <p class="price__phase"><span class="en">Foundation Phase</span><span class="af">Grondslagfase</span></p>
-        <a class="btn btn--outline" href="https://wa.me/27622579987?text=TEACHER" target="_blank" rel="noopener"><span class="en">Enrol Now</span><span class="af">Skryf Nou In</span></a>
-      </article>
-      <article class="price price--featured reveal" data-tilt>
-        <p class="price__grade"><span class="en">Grade 4 – Grade 6</span><span class="af">Graad 4 – Graad 6</span></p>
-        <p class="price__amt"><sup>R</sup>850<small><span class="en">/ month</span><span class="af">/ maand</span></small></p>
-        <p class="price__phase"><span class="en">Intermediate Phase</span><span class="af">Intermediêre Fase</span></p>
-        <a class="btn btn--grad" href="https://wa.me/27622579987?text=TEACHER" target="_blank" rel="noopener"><span class="en">Enrol Now</span><span class="af">Skryf Nou In</span></a>
-      </article>
-      <article class="price reveal" data-tilt>
-        <p class="price__grade"><span class="en">Grade 7 – Grade 9</span><span class="af">Graad 7 – Graad 9</span></p>
-        <p class="price__amt"><sup>R</sup>950<small><span class="en">/ month</span><span class="af">/ maand</span></small></p>
-        <p class="price__phase"><span class="en">Senior Phase</span><span class="af">Senior Fase</span></p>
-        <a class="btn btn--outline" href="https://wa.me/27622579987?text=TEACHER" target="_blank" rel="noopener"><span class="en">Enrol Now</span><span class="af">Skryf Nou In</span></a>
-      </article>
-    </div>
-    <div class="fee-notes">
-      <div class="fee-note reveal">
-        <p class="fee-note__big"><span class="en">Once-off Enrolment / Admin Fee with My Home Teacher:</span><span class="af">Eenmalige Inskrywings- / Administrasiefooi by My Home Teacher:</span> <b>R500</b></p>
-        <p class="muted"><span class="en">Please note: Enrolment with My Home Teacher is R500 once-off. Registration with the Department of Education itself is FREE. We help you complete and submit your parent registration at no extra government cost.</span><span class="af">Neem asseblief kennis: Inskrywing by My Home Teacher is R500 eenmalig. Registrasie by die Departement van Onderwys self is GRATIS. Ons help jou om jou ouer-registrasie te voltooi en in te dien teen geen ekstra regeringskoste nie.</span></p>
-      </div>
-      <div class="fee-note fee-note--ged reveal">
-        <p class="fee-note__big"><span class="en">GED Support Tutoring:</span><span class="af">GED Ondersteuningsonderrig:</span> <b><span class="en">Price on request</span><span class="af">Prys op aanvraag</span></b></p>
-        <p class="muted"><span class="en">Message us “GED” for fees, because it depends on how many subjects you need and how many live lessons per week.</span><span class="af">Stuur vir ons “GED” vir fooie, want dit hang af van hoeveel vakke jy nodig het en hoeveel lewendige lesse per week.</span></p>
-      </div>
+    <div class="teaser-grid">
+      <a class="teaser reveal" href="fees.html" data-tilt>
+        <div class="teaser__img"><img src="assets/img/books-apple.jpg" alt="Books, an apple and alphabet blocks" loading="lazy" width="1400" height="988"></div>
+        <div class="teaser__body">
+          <p class="teaser__tag"><span class="en">Grades R – 9 · CAPS-aligned</span><span class="af">Graad R – 9 · KABV-belyn</span></p>
+          <h3><span class="en">From <b>R750</b> per month</span><span class="af">Vanaf <b>R750</b> per maand</span></h3>
+          <ul class="mini-prices">
+            <li><span><span class="en">Grade R – 3</span><span class="af">Graad R – 3</span></span><b>R750</b></li>
+            <li><span><span class="en">Grade 4 – 6</span><span class="af">Graad 4 – 6</span></span><b>R850</b></li>
+            <li><span><span class="en">Grade 7 – 9</span><span class="af">Graad 7 – 9</span></span><b>R950</b></li>
+          </ul>
+          <span class="teaser__link"><span class="en">See all fees</span><span class="af">Sien alle fooie</span><svg><use href="#i-arrow"/></svg></span>
+        </div>
+      </a>
+      <a class="teaser teaser--dark reveal" href="ged.html" data-tilt>
+        <div class="teaser__img"><img src="assets/img/teen-headphones.jpg" alt="Young learner studying on a laptop with headphones" loading="lazy" width="1400" height="933"></div>
+        <div class="teaser__body">
+          <p class="teaser__tag"><span class="en">New Service · 17+</span><span class="af">Nuwe Diens · 17+</span></p>
+          <h3><span class="en">GED <b>Support Tutor</b></span><span class="af">GED <b>Ondersteuning</b></span></h3>
+          <p><span class="en">Live, face-to-face online lessons in all 4 GED subjects, plus mock tests before your practice tests and finals.</span><span class="af">Lewendige, aangesig-tot-aangesig aanlyn lesse in al 4 GED-vakke, plus proeftoetse voor jou oefentoetse en finale eksamens.</span></p>
+          <span class="teaser__link"><span class="en">Learn about GED</span><span class="af">Lees oor GED</span><svg><use href="#i-arrow"/></svg></span>
+        </div>
+      </a>
     </div>
   </div>
 </section>
 
-<!-- WHO FOR -->
-<section class="section who" id="who">
-  <div class="container">
-    <div class="section__head">
-      <p class="eyebrow reveal"><span class="en">Is This For You?</span><span class="af">Is Dit Vir Jou?</span></p>
-      <h2 class="h2 reveal"><span class="en">Who Is My Home Teacher <em>For?</em></span><span class="af">Vir Wie Is My Home Teacher<em>?</em></span></h2>
-    </div>
-    <ul class="who__grid">
-      <li class="reveal"><span class="who__n">01</span><span class="en">Parents who want CAPS, but don't want a big, expensive online school</span><span class="af">Ouers wat KABV wil hê, maar nie 'n groot, duur aanlyn skool wil hê nie</span></li>
-      <li class="reveal"><span class="who__n">02</span><span class="en">Farm families, travelling families, and families in small towns</span><span class="af">Plaasgesinne, reisgesinne, en gesinne in klein dorpe</span></li>
-      <li class="reveal"><span class="who__n">03</span><span class="en">Children who need to learn at their own pace</span><span class="af">Kinders wat teen hulle eie pas moet leer</span></li>
-      <li class="reveal"><span class="who__n">04</span><span class="en">Children who are struggling in a big classroom</span><span class="af">Kinders wat sukkel in 'n groot klaskamer</span></li>
-      <li class="reveal"><span class="who__n">05</span><span class="en">Parents who want a real teacher, not just books</span><span class="af">Ouers wat 'n regte juffrou wil hê, nie net boeke nie</span></li>
-      <li class="reveal"><span class="who__n">06</span><span class="en">Older learners who want GED support with a live tutor</span><span class="af">Ouer leerders wat GED-ondersteuning met 'n lewendige onderwyser wil hê</span></li>
-    </ul>
-  </div>
-</section>
-
-<!-- WHAT WE ARE -->
-<section class="section are" id="are">
-  <div class="container">
-    <div class="section__head">
-      <p class="eyebrow reveal"><span class="en">Clear &amp; Transparent</span><span class="af">Duidelik &amp; Deursigtig</span></p>
-      <h2 class="h2 reveal"><span class="en">What We Are / <em>What We Are Not</em></span><span class="af">Wat Ons Is / <em>Wat Ons Nie Is Nie</em></span></h2>
-    </div>
-    <div class="are__grid">
-      <div class="are__col are__col--yes reveal" data-tilt>
-        <h3><span class="en">We ARE:</span><span class="af">Ons IS:</span></h3>
-        <ul>
-          <li><svg><use href="#i-check"/></svg><span class="en">A CAPS-aligned curriculum provider for Grades R-9</span><span class="af">'n KABV-belynde kurrikulumverskaffer vir Graad R-9</span></li>
-          <li><svg><use href="#i-check"/></svg><span class="en">A qualified, SACE-registered teacher teaching your child</span><span class="af">'n Gekwalifiseerde, SACE-geregistreerde juffrou wat jou kind onderrig</span></li>
-          <li><svg><use href="#i-check"/></svg><span class="en">A GED Support Tutor for GED students</span><span class="af">'n GED Ondersteuningsonderwyser vir GED-studente</span></li>
-        </ul>
-      </div>
-      <div class="are__col are__col--no reveal" data-tilt>
-        <h3><span class="en">We are NOT:</span><span class="af">Ons is NIE:</span></h3>
-        <ul>
-          <li><svg><use href="#i-x"/></svg><span class="en">A school</span><span class="af">'n Skool nie</span></li>
-          <li><svg><use href="#i-x"/></svg><span class="en">An accredited provider (because this does not exist for R-9)</span><span class="af">'n Geakkrediteerde verskaffer nie (want dit bestaan nie vir R-9 nie)</span></li>
-          <li><svg><use href="#i-x"/></svg><span class="en">A matric provider</span><span class="af">'n Matriekverskaffer nie</span></li>
-          <li><svg><use href="#i-x"/></svg><span class="en">GED.com</span><span class="af">GED.com nie</span></li>
-        </ul>
-      </div>
-    </div>
-    <p class="are__note reveal"><span class="en">Your child remains a homeschool learner, registered by <b>YOU</b> as the parent with the Provincial Department of Education. We help you with that paperwork.</span><span class="af">Jou kind bly 'n tuisonderrig-leerder, geregistreer deur <b>JOU</b> as die ouer by die Provinsiale Departement van Onderwys. Ons help jou met daardie papierwerk.</span></p>
-  </div>
-</section>
-
-<!-- CTA + CONTACT -->
 <section class="section cta" id="contact">
   <div class="container">
     <div class="cta__card reveal">
@@ -490,13 +336,38 @@
 
 <footer class="footer">
   <div class="container footer__grid">
-    <div>
-      <img src="assets/wordmark.jpg" alt="My Home Teacher — Learn · Explore · Achieve" class="footer__logo" width="730" height="348">
+    <div class="footer__brand">
+      <a href="index.html"><img src="assets/wordmark.jpg" alt="My Home Teacher — Learn · Explore · Achieve" class="footer__logo" width="730" height="348" loading="lazy"></a>
+      <p class="muted small"><span class="en">CAPS-Aligned Curriculum Provider | Grades R - 9 | Afrikaans &amp; English | 100% Online</span><span class="af">KABV-belynde Kurrikulumverskaffer | Graad R - 9 | Afrikaans &amp; Engels | 100% Aanlyn</span></p>
     </div>
-    <div class="footer__info">
-      <p><span class="en">CAPS-Aligned Curriculum Provider | Grades R - 9 | Afrikaans &amp; English | 100% Online</span><span class="af">KABV-belynde Kurrikulumverskaffer | Graad R - 9 | Afrikaans &amp; Engels | 100% Aanlyn</span></p>
-      <p class="muted small"><span class="en">My Home Teacher is not a school and does not claim accreditation — no accreditation exists for Grades R–9 homeschool providers in South Africa. Not affiliated with GED.com.</span><span class="af">My Home Teacher is nie 'n skool nie en beweer nie akkreditasie nie — geen akkreditasie bestaan vir Graad R–9 tuisonderrigverskaffers in Suid-Afrika nie. Nie geaffilieer met GED.com nie.</span></p>
-      <p class="small">© <span id="year">2026</span> My Home Teacher · <a href="mailto:info@myhometeacher.co.za">info@myhometeacher.co.za</a> · <a href="tel:+27622579987">062 257 9987</a></p>
+    <div class="footer__col">
+      <h4><span class="en">Pages</span><span class="af">Bladsye</span></h4>
+      <ul>
+        <li><a href="index.html"><span class="en">Home</span><span class="af">Tuis</span></a></li>
+        <li><a href="about.html"><span class="en">About Us</span><span class="af">Oor Ons</span></a></li>
+        <li><a href="how-it-works.html"><span class="en">How It Works</span><span class="af">Hoe Dit Werk</span></a></li>
+        <li><a href="fees.html"><span class="en">Fees</span><span class="af">Fooie</span></a></li>
+        <li><a href="ged.html"><span class="en">GED Support Tutor</span><span class="af">GED Ondersteuning</span></a></li>
+        <li><a href="contact.html"><span class="en">Contact</span><span class="af">Kontak</span></a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4><span class="en">Get In Touch</span><span class="af">Kontak Ons</span></h4>
+      <ul>
+        <li><a href="https://wa.me/27622579987" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>062 257 9987</a></li>
+        <li><a href="mailto:info@myhometeacher.co.za"><svg><use href="#i-mail"/></svg>info@myhometeacher.co.za</a></li>
+        <li><a href="mailto:registration@myhometeacher.co.za"><svg><use href="#i-mail"/></svg>registration@myhometeacher.co.za</a></li>
+        <li><a href="mailto:finance@myhometeacher.co.za"><svg><use href="#i-mail"/></svg>finance@myhometeacher.co.za</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer__legal">
+    <p class="muted small"><span class="en">My Home Teacher is not a school and does not claim accreditation — no accreditation exists for Grades R–9 homeschool providers in South Africa. Not affiliated with GED.com.</span><span class="af">My Home Teacher is nie 'n skool nie en beweer nie akkreditasie nie — geen akkreditasie bestaan vir Graad R–9 tuisonderrigverskaffers in Suid-Afrika nie. Nie geaffilieer met GED.com nie.</span></p>
+  </div>
+  <div class="footer__bar">
+    <div class="container footer__bar-inner">
+      <p>© <span id="year">2026</span> My Home Teacher. <span class="en">All rights reserved.</span><span class="af">Alle regte voorbehou.</span></p>
+      <p class="credit"><span class="en">Website designed &amp; developed by</span><span class="af">Webwerf ontwerp &amp; ontwikkel deur</span> <a href="https://www.thewebster.co.za" target="_blank" rel="noopener">The Webster</a></p>
     </div>
   </div>
 </footer>

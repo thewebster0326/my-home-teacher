@@ -1,8 +1,8 @@
 (function () {
   var root = document.documentElement;
   var titles = {
-    en: 'My Home Teacher | CAPS-Aligned Homeschooling, Grades R–9 | Afrikaans & English',
-    af: 'My Home Teacher | KABV-belynde Tuisonderrig, Graad R–9 | Afrikaans & Engels'
+    en: root.getAttribute('data-title-en') || document.title,
+    af: root.getAttribute('data-title-af') || document.title
   };
 
   function setLang(l, animate) {

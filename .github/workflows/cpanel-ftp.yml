@@ -47,3 +47,5 @@ jobs:
             .github/**
             .claude/**
             README.md
+            src/**
+            tools/**

@@ -116,6 +116,14 @@ function scene3d(canvas, { variant }) {
     add(new THREE.Mesh(new THREE.SphereGeometry(0.28, 24, 24), mat(C.blue)), [-9.6, 0.6, -4], 1, 1.6);
     add(new THREE.Mesh(new THREE.TorusKnotGeometry(0.4, 0.13, 100, 16), mat(C.blue)), [4.2, 6.4, -7], 1, .9);
     if (mobile) items.forEach(o => o.scale.multiplyScalar(.7));
+  } else if (variant === 'page') {
+    add(makeCap(), [8.2, 4.6, -3], 0.9, .8);
+    add(makePencil(), [-8.6, -3.8, -2], 0.8, 1);
+    add(makeBook(C.blue), [-8.8, 4.4, -4], 0.9, .7);
+    add(new THREE.Mesh(new THREE.TorusGeometry(0.6, 0.2, 32, 80), mat(C.green)), [1.5, -5.4, -4], 1, 1.2);
+    add(new THREE.Mesh(new THREE.IcosahedronGeometry(0.5, 0), mat(C.teal, { flatShading: true })), [-1.5, 5.6, -6], 1, 1.3);
+    add(new THREE.Mesh(new THREE.SphereGeometry(0.35, 32, 32), mat(C.lime)), [9.5, -3, -5], 1, 1.4);
+    if (mobile) items.forEach(o => o.scale.multiplyScalar(.6));
   } else {
     const glass = (c) => new THREE.MeshPhysicalMaterial({ color: c, roughness: .05, transmission: .85, thickness: 1, clearcoat: 1, ior: 1.4 });
     add(new THREE.Mesh(new THREE.TorusGeometry(1.4, 0.45, 40, 100), glass(0xffffff)), [6.5, 1.5, -2], 1, .6);
@@ -178,3 +186,4 @@ function scene3d(canvas, { variant }) {
 
 scene3d(document.getElementById('hero3d'), { variant: 'hero' });
 scene3d(document.getElementById('cta3d'), { variant: 'cta' });
+document.querySelectorAll('canvas.page3d').forEach(c => scene3d(c, { variant: 'page' }));
