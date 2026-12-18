@@ -26,7 +26,11 @@
 
   // Nav
   var nav = document.querySelector('.nav');
-  var onScroll = function () { nav.classList.toggle('is-scrolled', window.scrollY > 30); };
+  var onScroll = function () {
+    nav.classList.toggle('is-scrolled', window.scrollY > 30);
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    nav.style.setProperty('--progress', max > 0 ? Math.min(window.scrollY / max, 1).toFixed(4) : 0);
+  };
   onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
   var burger = document.querySelector('.burger');
   burger.addEventListener('click', function () {
@@ -36,6 +40,34 @@
   document.querySelectorAll('.nav__links a').forEach(function (a) {
     a.addEventListener('click', function () { nav.classList.remove('is-open'); burger.setAttribute('aria-expanded', 'false'); });
   });
+
+  // Close the mobile menu when tapping outside it
+  document.addEventListener('click', function (e) {
+    if (nav.classList.contains('is-open') && !nav.contains(e.target)) {
+      nav.classList.remove('is-open'); burger.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // Sliding pill behind the nav links (desktop)
+  var links = document.querySelector('.nav__links');
+  var ind = document.querySelector('.nav__indicator');
+  if (links && ind) {
+    var active = links.querySelector('.nav-link.is-active');
+    var moveTo = function (el) {
+      if (!el || getComputedStyle(ind).display === 'none') { ind.style.opacity = 0; return; }
+      ind.style.width = el.offsetWidth + 'px';
+      ind.style.transform = 'translateX(' + el.offsetLeft + 'px)';
+      ind.style.opacity = 1;
+    };
+    links.querySelectorAll('.nav-link').forEach(function (a) {
+      a.addEventListener('mouseenter', function () { moveTo(a); });
+    });
+    links.addEventListener('mouseleave', function () { moveTo(active); });
+    var settle = function () { ind.style.transition = 'none'; moveTo(active); void ind.offsetWidth; ind.style.transition = ''; };
+    window.addEventListener('resize', settle);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(settle); else settle();
+    document.querySelectorAll('[data-set-lang]').forEach(function (b) { b.addEventListener('click', function () { setTimeout(settle, 30); }); });
+  }
 
   // Reveal on scroll, staggered by siblings
   var items = document.querySelectorAll('.reveal');

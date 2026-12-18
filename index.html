@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=ee4c16f6">
+<link rel="stylesheet" href="styles.css?v=c83bb280">
 <script>
   // Set language before paint to avoid flashing the wrong language
   (function () {
@@ -66,28 +66,59 @@
   <symbol id="i-live" viewBox="0 0 24 24"><rect x="2.5" y="5" width="13" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 10l6-3.5v11l-6-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
 </svg>
 <header class="nav" id="top">
-  <div class="nav__inner">
-    <a href="index.html" aria-current="page" class="is-active brand" aria-label="My Home Teacher — Home">
-      <img src="assets/icon.png" alt="" width="44" height="44">
-      <span class="brand__text">My Home <b>Teacher</b></span>
-    </a>
-    <nav class="nav__links" aria-label="Main">
-      <a href="index.html" aria-current="page" class="is-active "><span class="en">Home</span><span class="af">Tuis</span></a>
-      <a href="about.html" class=""><span class="en">About</span><span class="af">Oor Ons</span></a>
-      <a href="how-it-works.html" class=""><span class="en">How It Works</span><span class="af">Hoe Dit Werk</span></a>
-      <a href="fees.html" class=""><span class="en">Fees</span><span class="af">Fooie</span></a>
-      <a href="ged.html" class="">GED</a>
-      <a href="contact.html" class=""><span class="en">Contact</span><span class="af">Kontak</span></a>
-    </nav>
-    <div class="nav__actions">
-      <div class="lang" role="group" aria-label="Language / Taal">
-        <button type="button" data-set-lang="en" aria-label="English">EN</button>
-        <button type="button" data-set-lang="af" aria-label="Afrikaans">AF</button>
-        <span class="lang__pill" aria-hidden="true"></span>
+  <div class="topbar">
+    <div class="topbar__inner">
+      <p class="topbar__msg">
+        <span class="topbar__dot" aria-hidden="true"></span>
+        <span class="en">CAPS-Aligned · Grades R–9 · Afrikaans &amp; English · 100% Online</span>
+        <span class="af">KABV-belyn · Graad R–9 · Afrikaans &amp; Engels · 100% Aanlyn</span>
+      </p>
+      <div class="topbar__links">
+        <a href="tel:+27622579987"><svg><use href="#i-phone"/></svg>062 257 9987</a>
+        <a href="mailto:info@myhometeacher.co.za"><svg><use href="#i-mail"/></svg>info@myhometeacher.co.za</a>
+        <a class="topbar__trial" href="https://wa.me/27622579987?text=TEACHER" target="_blank" rel="noopener"><span class="en">FREE trial week →</span><span class="af">GRATIS proefweek →</span></a>
       </div>
-      <a class="btn btn--sm btn--grad nav__cta" href="contact.html"><span class="en">Enrol Now</span><span class="af">Skryf Nou In</span></a>
-      <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
     </div>
+  </div>
+
+  <div class="nav__shell">
+    <div class="nav__inner">
+      <a href="index.html" class="brand" aria-label="My Home Teacher — Home">
+        <span class="brand__mark"><img src="assets/icon.png" alt="" width="48" height="48"></span>
+        <span class="brand__text">
+          <span class="brand__name">My Home <b>Teacher</b></span>
+          <span class="brand__tag">Learn · Explore · Achieve</span>
+        </span>
+      </a>
+
+      <nav class="nav__links" aria-label="Main">
+        <span class="nav__indicator" aria-hidden="true"></span>
+        <a href="index.html" aria-current="page" class="nav-link is-active"><span class="en">Home</span><span class="af">Tuis</span></a>
+        <a href="about.html" class="nav-link"><span class="en">About</span><span class="af">Oor Ons</span></a>
+        <a href="how-it-works.html" class="nav-link"><span class="en">How It Works</span><span class="af">Hoe Dit Werk</span></a>
+        <a href="fees.html" class="nav-link"><span class="en">Fees</span><span class="af">Fooie</span></a>
+        <a href="ged.html" class="nav-link">GED<sup class="nav__new"><span class="en">New</span><span class="af">Nuut</span></sup></a>
+        <a href="contact.html" class="nav-link"><span class="en">Contact</span><span class="af">Kontak</span></a>
+        <div class="nav__mobile-extra">
+          <a class="btn btn--grad" href="contact.html"><span class="en">Enrol Now</span><span class="af">Skryf Nou In</span><svg><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--glass" href="https://wa.me/27622579987" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span class="en">WhatsApp Us</span><span class="af">WhatsApp Ons</span></a>
+        </div>
+      </nav>
+
+      <div class="nav__actions">
+        <div class="lang" role="group" aria-label="Language / Taal">
+          <svg class="lang__globe" aria-hidden="true"><use href="#i-lang"/></svg>
+          <div class="lang__switch">
+            <button type="button" data-set-lang="en" aria-label="English">EN</button>
+            <button type="button" data-set-lang="af" aria-label="Afrikaans">AF</button>
+            <span class="lang__pill" aria-hidden="true"></span>
+          </div>
+        </div>
+        <a class="btn btn--sm btn--grad btn--shine nav__cta" href="contact.html"><span class="en">Enrol Now</span><span class="af">Skryf Nou In</span><svg><use href="#i-arrow"/></svg></a>
+        <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <span class="nav__progress" aria-hidden="true"></span>
   </div>
 </header>
 
@@ -374,7 +405,7 @@
 
 <a class="wa-float" href="https://wa.me/27622579987" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
 
-<script src="main.js?v=dd724fb3" defer></script>
+<script src="main.js?v=27da0a43" defer></script>
 <script type="importmap">{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js" } }</script>
 <script type="module" src="hero3d.js?v=d4b19d6c"></script>
 </body>

@@ -56,7 +56,7 @@ def render(name, meta):
     body = re.sub(r"\{\{>\s*([\w-]+)\s*\}\}", lambda m: read(f"sections/{m.group(1)}.html"), body)
     header = read("partials/header.html")
     # mark the active nav link
-    header = header.replace(f'href="{name}.html" class="', f'href="{name}.html" aria-current="page" class="is-active ')
+    header = header.replace(f'href="{name}.html" class="nav-link"', f'href="{name}.html" aria-current="page" class="nav-link is-active"')
     html = (
         read("partials/head.html")
         .replace("{{title}}", htmlesc.escape(meta["en"]))
